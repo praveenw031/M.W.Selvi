@@ -1,0 +1,322 @@
+/*==================================================
+DROPDOWN MENU
+==================================================*/
+
+.dropdown{
+
+    position:absolute;
+
+    top:100%;
+
+    left:0;
+
+    width:240px;
+
+    background:#fff;
+
+    border:1px solid #eeeeee;
+
+    border-radius:14px;
+
+    padding:12px 0;
+
+    box-shadow:
+    0 20px 50px rgba(0,0,0,.08);
+
+    opacity:0;
+
+    visibility:hidden;
+
+    transform:translateY(15px);
+
+    transition:.35s ease;
+
+    z-index:1000;
+
+}
+
+.nav-menu li:hover .dropdown{
+
+    opacity:1;
+
+    visibility:visible;
+
+    transform:translateY(0);
+
+}
+
+.dropdown li{
+
+    width:100%;
+
+}
+
+.dropdown li a{
+
+    display:block;
+
+    padding:13px 22px;
+
+    font-size:15px;
+
+    color:#555;
+
+    transition:.3s;
+
+}
+
+.dropdown li a:hover{
+
+    background:#f5f9ff;
+
+    color:var(--primary);
+
+    padding-left:28px;
+
+}
+
+
+/*==================================================
+NAV ICONS
+==================================================*/
+
+.nav-icons{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:20px;
+
+}
+
+.nav-icons svg{
+
+    font-size:20px;
+
+    color:#222;
+
+    cursor:pointer;
+
+    transition:.3s ease;
+
+}
+
+.nav-icons svg:hover{
+
+    color:var(--primary);
+
+    transform:translateY(-2px);
+
+}
+
+
+/*==================================================
+ICON DIVIDER
+==================================================*/
+
+.vertical{
+
+    width:1px;
+
+    height:24px;
+
+    background:#dddddd;
+
+}
+
+
+/*==================================================
+ICON BADGE
+==================================================*/
+
+.icon-badge{
+
+    position:relative;
+
+    display:flex;
+
+    align-items:center;
+
+    justify-content:center;
+
+    cursor:pointer;
+
+}
+
+.icon-badge span{
+
+    position:absolute;
+
+    top:-8px;
+
+    right:-10px;
+
+    width:18px;
+
+    height:18px;
+
+    border-radius:50%;
+
+    background:var(--primary);
+
+    color:#fff;
+
+    font-size:10px;
+
+    font-weight:600;
+
+    display:flex;
+
+    align-items:center;
+
+    justify-content:center;
+
+    box-shadow:
+    0 5px 15px rgba(12,76,144,.35);
+
+}
+
+
+/*==================================================
+SEARCH ICON
+==================================================*/
+
+.nav-icons svg:first-child{
+
+    transition:.35s;
+
+}
+
+.nav-icons svg:first-child:hover{
+
+    transform:rotate(10deg) scale(1.08);
+
+}
+
+
+/*==================================================
+USER ICON
+==================================================*/
+
+.nav-icons svg:nth-child(3):hover{
+
+    transform:scale(1.12);
+
+}
+
+
+/*==================================================
+HEART
+==================================================*/
+
+.icon-badge:hover svg{
+
+    color:#ff4d6d;
+
+}
+
+
+/*==================================================
+CART
+==================================================*/
+
+.icon-badge:last-child:hover svg{
+
+    color:var(--primary);
+
+}
+
+
+/*==================================================
+LOGO HOVER
+==================================================*/
+
+.logo{
+
+    transition:.35s;
+
+}
+
+.logo:hover{
+
+    transform:translateY(-2px);
+
+}
+
+
+/*==================================================
+NAV LINK HOVER
+==================================================*/
+
+.nav-menu li{
+
+    transition:.35s;
+
+}
+
+.nav-menu li:hover{
+
+    transform:translateY(-2px);
+
+}
+
+
+/*==================================================
+TOP BAR HOVER
+==================================================*/
+
+.top-left span,
+.top-right .dropdown-item{
+
+    transition:.35s;
+
+}
+
+.top-left span:hover{
+
+    color:#77b3ff;
+
+}
+
+.top-right .dropdown-item:hover svg{
+
+    transform:rotate(180deg);
+
+}
+
+
+/*==================================================
+BUTTON TRANSITIONS
+==================================================*/
+
+button{
+
+    transition:.35s;
+
+}
+
+button:hover{
+
+    transform:scale(1.05);
+
+}
+
+
+/*==================================================
+SCROLL EFFECT
+==================================================*/
+
+.navbar-wrapper.sticky .navbar{
+
+    background:rgba(255,255,255,.95);
+
+    backdrop-filter:blur(20px);
+
+}
+
+.navbar-wrapper.sticky .topbar{
+
+    display:none;
+
+}

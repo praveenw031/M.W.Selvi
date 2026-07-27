@@ -1,0 +1,12 @@
+.features {
+  padding: 2rem 1.5rem;
+}
+
+.features h2 {
+  margin-bottom: 1rem;
+}
+
+.features ul {
+  padding-left: 1.25rem;
+  color: #374151;
+}

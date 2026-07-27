@@ -1,0 +1,176 @@
+.whatsapp-community {
+  position: relative;
+  overflow: hidden;
+  padding: 110px 0 90px;
+  background: linear-gradient(156deg, #ffffff 0%, #cae6ff4f 100%);
+  isolation: isolate;
+}
+
+.whatsapp-community__background {
+  position: absolute;
+  inset: 0;
+  /* background:
+    radial-gradient(circle at 15% 20%, rgba(117, 172, 255, 0.26), transparent 24%),
+    radial-gradient(circle at 82% 25%, rgba(15, 100, 183, 0.18), transparent 24%),
+    radial-gradient(circle at 50% 100%, rgba(112, 171, 255, 0.18), transparent 28%); */
+  filter: blur(0px);
+  z-index: 0;
+}
+
+.whatsapp-community__content {
+  position: relative;
+  z-index: 2;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 2rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+}
+
+.whatsapp-community__heading {
+  margin: 0 0 20px;
+  font-family: 'Arial Black', 'Inter', sans-serif;
+  font-size: clamp(2.6rem, 7vw, 6.8rem);
+  line-height: 0.9;
+  letter-spacing: -0.06em;
+  text-transform: uppercase;
+  color: #0d223f;
+  font-weight: 900;
+}
+
+.whatsapp-community__description {
+  margin: 0 0 24px;
+  max-width: 650px;
+  font-size: clamp(1rem, 1.35vw, 1.12rem);
+  line-height: 1.7;
+  color: #516278;
+}
+
+.whatsapp-community__cta-wrap {
+  margin-bottom: 24px;
+}
+
+.whatsapp-community__button {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  padding: 14px 24px;
+  border-radius: 999px;
+  background: linear-gradient(135deg, #25d366 0%, #22c55e 100%);
+  color: #ffffff;
+  font-weight: 700;
+  box-shadow: 0 18px 46px rgba(37, 211, 102, 0.25);
+  text-decoration: none;
+  transition: transform 0.35s ease, box-shadow 0.35s ease;
+  position: relative;
+  overflow: hidden;
+}
+
+.whatsapp-community__button:hover,
+.whatsapp-community__button:focus-visible {
+  transform: translateY(-3px) scale(1.01);
+  box-shadow: 0 24px 56px rgba(37, 211, 102, 0.3);
+}
+
+.whatsapp-community__button::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(circle at var(--mx, 50%) var(--my, 50%), rgba(255,255,255,0.24), transparent 42%);
+  pointer-events: none;
+}
+
+.whatsapp-community__button-icon {
+  display: grid;
+  place-items: center;
+}
+
+.whatsapp-community__button-arrow {
+  display: inline-flex;
+  transform: translateX(0);
+  transition: transform 0.35s ease;
+}
+
+.whatsapp-community__button:hover .whatsapp-community__button-arrow {
+  transform: translateX(4px);
+}
+
+.whatsapp-community__scene-wrap {
+  width: min(100%, 780px);
+  margin-top: 18px;
+  border-radius: 32px;
+  background: rgba(255,255,255,0.55);
+  border: 1px solid rgba(112, 171, 255, 0.18);
+  box-shadow: 0 20px 46px rgba(16, 61, 110, 0.12);
+  backdrop-filter: blur(10px);
+  overflow: hidden;
+}
+
+.whatsapp-community__scene {
+  width: 100%;
+  height: 360px;
+  position: relative;
+}
+
+.whatsapp-community__floating-icons {
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  pointer-events: none;
+}
+
+.whatsapp-community__floating-icon {
+  position: absolute;
+  display: grid;
+  place-items: center;
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  background: rgba(255,255,255,0.9);
+  color: #25d366;
+  box-shadow: 0 12px 30px rgba(37, 211, 102, 0.18);
+  border: 1px solid rgba(112, 171, 255, 0.18);
+  animation: floatIcon 2.6s ease-in-out infinite;
+  opacity: 0.8;
+}
+
+@keyframes floatIcon {
+  0%, 100% { transform: translateY(0) rotate(0deg); }
+  50% { transform: translateY(-10px) rotate(6deg); }
+}
+
+@media (max-width: 900px) {
+  .whatsapp-community {
+    padding: 90px 0 72px;
+  }
+
+  .whatsapp-community__heading {
+    font-size: clamp(2.2rem, 5.4vw, 3.8rem);
+  }
+
+  .whatsapp-community__scene {
+    height: 300px;
+  }
+}
+
+@media (max-width: 640px) {
+  .whatsapp-community__content {
+    padding: 0 1rem;
+  }
+
+  .whatsapp-community__heading {
+    font-size: 2.4rem;
+    line-height: 0.95;
+  }
+
+  .whatsapp-community__button {
+    width: 100%;
+    justify-content: center;
+  }
+
+  .whatsapp-community__scene {
+    height: 260px;
+  }
+}

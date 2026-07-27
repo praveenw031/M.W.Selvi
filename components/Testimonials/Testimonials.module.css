@@ -1,0 +1,9 @@
+.testimonials {
+  padding: 2rem 1.5rem;
+  background: #f9fafb;
+}
+
+.testimonials blockquote {
+  font-style: italic;
+  color: #4b5563;
+}

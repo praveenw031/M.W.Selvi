@@ -1,26 +1,372 @@
-@import "tailwindcss";
+/* =====================================================
+   GLOBAL STYLES
+===================================================== */
 
-:root {
-  --background: #ffffff;
-  --foreground: #171717;
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
 }
 
-@theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
-}
-
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+html {
+    scroll-behavior: smooth;
 }
 
 body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+    font-family: Inter, sans-serif;
+    background: #ffffff;
+    color: #111827;
+    overflow-x: hidden;
+}
+
+a {
+    text-decoration: none !important;
+    color: inherit;
+}
+
+a:hover {
+    text-decoration: none !important;
+}
+
+ul {
+    list-style: none;
+}
+
+button {
+    border: none;
+    background: none;
+    cursor: pointer;
+}
+
+/* =====================================================
+   VARIABLES
+===================================================== */
+
+:root {
+
+    --primary: #0C4C90;
+    --primary-light: #2F80ED;
+
+    --white: #ffffff;
+
+    --black: #111111;
+
+    --text: #444444;
+
+    --border: #ECECEC;
+
+    --transition: .35s ease;
+
+    --shadow:
+        0 15px 40px rgba(0, 0, 0, .08);
+
+}
+
+
+/* =====================================================
+   CONTAINER
+===================================================== */
+
+.container {
+
+    width: 92%;
+    max-width: 1320px;
+
+    margin: auto;
+
+}
+
+
+/* =====================================================
+   HEADER
+===================================================== */
+
+.navbar-wrapper {
+
+    width: 100%;
+
+    position: fixed;
+
+    left: 0;
+
+    top: 0;
+
+    z-index: 999;
+
+    transition: .4s ease;
+
+}
+
+/* Sticky */
+
+.navbar-wrapper.sticky {
+
+    backdrop-filter: blur(18px);
+
+    background: rgba(255, 255, 255, .92);
+
+    box-shadow: 0 10px 35px rgba(0, 0, 0, .06);
+
+}
+
+
+/* =====================================================
+   TOP BAR
+===================================================== */
+
+.topbar {
+
+    background: #111111;
+
+    color: #ffffff;
+
+    height: 44px;
+
+    display: flex;
+
+    align-items: center;
+
+
+}
+
+.topbar-content {
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: space-between;
+
+}
+
+.top-left,
+.top-right {
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 18px;
+
+}
+
+.top-left span,
+.top-right span,
+.dropdown-item {
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 8px;
+
+    font-size: 14px;
+
+    color: #ffffff;
+
+}
+
+.dropdown-item {
+
+    cursor: pointer;
+
+    transition: var(--transition);
+
+}
+
+.dropdown-item:hover {
+
+    color: #6BA8FF;
+
+}
+
+.divider {
+
+    width: 1px;
+
+    height: 16px;
+
+    background: rgba(255, 255, 255, .18);
+
+}
+
+
+/* =====================================================
+   MAIN NAVBAR
+===================================================== */
+
+.custom-navbar {
+
+    background: #ffffff;
+
+    border-bottom: 1px solid var(--border);
+
+    height: 84px;
+
+    display: flex;
+
+    align-items: center;
+
+}
+
+.nav-content {
+
+    display: flex;
+
+    justify-content: space-between;
+
+    align-items: center;
+
+}
+
+
+/* =====================================================
+   LOGO
+===================================================== */
+
+.logo {
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 12px;
+
+}
+
+.logo-box {
+
+    width: 46px;
+
+    height: 46px;
+
+    border-radius: 12px;
+
+    background: linear-gradient(135deg,
+            var(--primary),
+            var(--primary-light));
+
+    color: #fff;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    font-size: 22px;
+
+    font-weight: 700;
+
+    transition: var(--transition);
+
+}
+
+.logo:hover .logo-box {
+
+    transform: rotate(-8deg) scale(1.05);
+
+}
+
+.logo span {
+
+    font-size: 34px;
+
+    font-weight: 700;
+
+    color: #111;
+
+    letter-spacing: -1px;
+
+}
+
+
+/* =====================================================
+   DESKTOP NAVIGATION
+===================================================== */
+
+.nav-menu {
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 38px;
+
+}
+
+.nav-menu>li {
+
+    position: relative;
+
+}
+
+.nav-menu>li>a {
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 6px;
+
+    color: #444;
+
+    font-size: 16px;
+
+    font-weight: 500;
+
+    transition: var(--transition);
+
+    position: relative;
+
+    padding: 30px 0;
+
+}
+
+/* Underline Animation */
+
+.nav-menu>li>a::after {
+
+    content: "";
+
+    position: absolute;
+
+    left: 0;
+
+    bottom: 24px;
+
+    width: 0;
+
+    height: 2px;
+
+    background: var(--primary);
+
+    transition: .35s;
+
+}
+
+.nav-menu>li>a:hover {
+
+    color: var(--primary);
+
+}
+
+.nav-menu>li>a:hover::after {
+
+    width: 100%;
+
+}
+
+.arrow {
+
+    font-size: 11px;
+
+    transition: .3s;
+
+}
+
+.nav-menu>li:hover .arrow {
+
+    transform: rotate(180deg);
+
 }
