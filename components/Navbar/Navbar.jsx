@@ -4,6 +4,8 @@ import { useEffect, useState } from "react";
 import Link from "next/link";
 import "./Navbar.css";
 
+import Image from "next/image";
+
 import {
   FaPhoneAlt,
   FaEnvelope,
@@ -126,9 +128,12 @@ export default function Navbar() {
 
             <Link href="/" className="logo">
 
-              {/* <div className="logo-box">
-                W
-              </div> */}
+              {/* <Image
+                src="/images/Selvi-Logo1.png"
+                alt="Selvi Logo"
+                width={40}
+                height={40}
+              /> */}
 
               <span>M.W.SELVI</span>
 
