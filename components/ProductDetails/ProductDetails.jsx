@@ -188,7 +188,8 @@ export default function ProductDetails({ product }) {
               </span>
             </div>
           )}
-
+  
+  
           {/* Product Meta */}
           <div className="meta-list">
             {data.subCategory && (

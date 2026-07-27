@@ -370,3 +370,11 @@ button {
     transform: rotate(180deg);
 
 }
+
+@media (max-width: 768px) {
+
+    section.container.mobile-product {
+        padding: 80px 10px 10px !important;
+    }
+
+}
