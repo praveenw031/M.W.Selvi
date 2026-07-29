@@ -160,7 +160,7 @@ export default function Footer() {
 
           <a href="mailto:support@selvi.com" className="contact-item">
             <FiMail />
-            <span>support@selvi.com</span>
+            <span>rosengo2012@gmail.com</span>
           </a>
 
         </div>
